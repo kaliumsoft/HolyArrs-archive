@@ -201,7 +201,7 @@ func (a archiveClient) get(ctx context.Context, endpoint string) (*http.Response
 	started := time.Now()
 	route, _, _ := strings.Cut(strings.TrimPrefix(req.URL.Path, "/"), "/")
 	log.Printf("DEBUG Archive HTTP request: route=%s", route)
-	req.Header.Set("User-Agent", "HolyArrs-archive/0.1 (https://github.com/mbartsch/HolyArrs-archive)")
+	req.Header.Set("User-Agent", "HolyArrs-archive/0.1 (https://github.com/kaliumsoft/HolyArrs-archive)")
 	response, err := a.client.Do(req)
 	if err != nil {
 		reason := "transport"
